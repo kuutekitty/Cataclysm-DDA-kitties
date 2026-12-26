@@ -148,7 +148,7 @@
       }
     ],
     "periodic_message": {  },
-    "wound_progression": [ { "id": "bleeding_stab_2", "chance": 100 } ]
+    "wound_progression": [ { "id": "bleeding_stab_1", "chance": 100 } ]
   },
   {
     "id": "stab_2",
