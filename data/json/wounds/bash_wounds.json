@@ -382,7 +382,7 @@
     "mod_values": [  ],
     "progress_timer": [
       {
-        "to_wound": "laceration_medium",
+        "to_wound": "laceration_1",
         "time": [ "4 days", "7 days" ],
         "flags": [ "MAIN_TIMER", "NATURAL_HEALING" ],
         "message": "The badly torn skin on your %s has started to close up."
