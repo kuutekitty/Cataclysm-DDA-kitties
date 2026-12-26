@@ -48,6 +48,18 @@
   },
   {
     "type": "fault_group",
+    "id": "handle_pike",
+    "//": "Mechanical damage of a pike shaft (181+ cm)",
+    "group": [
+      { "fault": "fault_handle_pike_chipping", "weight": 100 },
+      { "fault": "fault_handle_pike_cracked", "weight": 50 },
+      { "fault": "fault_handle_pike_broken_half", "weight": 25 },
+      { "fault": "fault_handle_pike_broken", "weight": 10 },
+      { "fault": "fault_handle_pike_off", "weight": 10 }
+    ]
+  },
+  {
+    "type": "fault_group",
     "id": "steel_pipe_short",
     "//": "Mechanical damage of a short handle made out of steel pipe (120 cm or less)",
     "group": [ { "fault": "fault_steel_pipe_bent", "weight": 100 }, { "fault": "fault_steel_pipe_bent_heavy", "weight": 10 } ]
