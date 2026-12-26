@@ -378,7 +378,7 @@
   },
   {
     "id": "bandage_cut_3_fix",
-    "copy-from": "bandage_wound_3",
+    "copy-from": "bandage_wound_4",
     "type": "wound_fix",
     "name": "Bandage the life-threatening gash",
     "description": "Clean and bandage your sliced-open limb.  The bandage will need to be changed in a day or two.",

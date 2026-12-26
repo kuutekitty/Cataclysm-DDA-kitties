@@ -219,7 +219,7 @@
     "mod_values": [  ],
     "progress_timer": [ { "to_wound": "cut_1", "time": [ "4 days", "6 days" ], "flags": [ "MAIN_TIMER", "NATURAL_HEALING" ] } ],
     "periodic_message": {  },
-    "wound_progression": [ { "id": "bleeding_cut_3", "chance": 100 } ]
+    "wound_progression": [ { "id": "bleeding_cut_2", "chance": 100 } ]
   },
   {
     "id": "cut_3",

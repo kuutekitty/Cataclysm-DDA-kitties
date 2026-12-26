@@ -139,7 +139,7 @@
     "damage_required": [ 20, 25 ],
     "pain": [ 14, 20 ],
     "severity": "MAJOR",
-    "wound_progression": [ { "id": "laceration_2", "chance": 70 } ],
+    "wound_progression": [ { "id": "bleeding_laceration_2", "chance": 70 } ],
     "limb_scores": [
       { "score": "manip", "mod": 0.3 },
       { "score": "block", "mod": 0.3 },
